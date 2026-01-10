@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="800" viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+  <!-- White background for title area -->
+  <rect width="1200" height="100" fill="#ffffff"/>
+  <!-- Title text -->
+  <text x="600" y="65" font-family="Arial" font-size="42" font-weight="bold" text-anchor="middle" fill="#333333">Gold Color Palette</text>
+  <!-- Color area background -->
+  <rect y="100" width="1200" height="700" fill="#ffffff"/>
+  <rect x="0.0" y="100" width="240.0" height="700" fill="#A57B00" />
+  <text x="120.0" y="466.0" font-family="Arial" font-size="32" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#ffffff">#A57B00</text>
+  <rect x="240.0" y="100" width="240.0" height="700" fill="#BF9A2F" />
+  <text x="360.0" y="466.0" font-family="Arial" font-size="32" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#000000">#BF9A2F</text>
+  <rect x="480.0" y="100" width="240.0" height="700" fill="#FABB00" />
+  <text x="600.0" y="466.0" font-family="Arial" font-size="32" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#000000">#FABB00</text>
+  <rect x="720.0" y="100" width="240.0" height="700" fill="#FACB3F" />
+  <text x="840.0" y="466.0" font-family="Arial" font-size="32" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#000000">#FACB3F</text>
+  <rect x="960.0" y="100" width="240.0" height="700" fill="#FAD76C" />
+  <text x="1080.0" y="466.0" font-family="Arial" font-size="32" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#000000">#FAD76C</text>
+</svg>
