@@ -1,0 +1,171 @@
+header.flow
+{
+    display: flex;
+    align-items: center;
+}
+
+img.mash-eating-gif{
+    width: 2.5%;
+    height: 90%;
+    border-radius: 50%;
+    position: relative;
+    left: 0%;
+}
+.button-background
+{
+    background-color:#fad76c;
+    border-radius: 40%;
+    width: 4%;
+    height: 80%;
+    position: relative;
+    top: 0%;
+    left: 40%;
+}
+
+.gif-border-color
+{
+    border: 0.3vh solid  #bf9a2f; 
+}
+
+section.hero-page
+{
+    position: absolute;
+        top: 1%;
+        left: 35%;
+    color: white;
+    text-shadow: 2px 2px 2px #000000;
+}
+img.hero-image
+{
+    position: relative;
+    width: 100%;
+    height: 50vh;
+}
+h1.hero-header
+{
+    font-size: 10vh;
+    font-family: 'Brush Script MT', cursive;
+}
+p.hero-header
+{
+    font-family: 'Times New Roman', Times;
+    font-size: 3vh;
+}
+
+section.content
+{
+    position: relative;
+        top:1vh;
+        left:12vw;
+    width: 50vw;
+    height: 100vh;
+    border-radius: 25px;
+    text-align: left;
+    margin: 5vh;
+}
+
+img.content-image
+{
+    width: 12vw;
+    height: 12vw;
+    border-radius: 50%;
+    border: 1vw solid #a57b00;
+}
+
+section.side-content
+{
+    position: absolute;
+    top: 60vh;
+    left: 70vw;
+}
+section.side-content-item2
+{
+    position: relative;
+    top: 8vh;
+}
+
+img.content-image-inside
+{
+    position: relative;
+    top: 4vh;
+    width: 15vh;
+    height: 16vh;
+}
+section.img1-location
+{
+    position: absolute;
+    top: 10vh;
+    left: 1vw;
+    width: 9vw;
+    height: 25vh;
+    background-color: #a57b00;
+    border-radius: 25px;
+    text-align: center;
+}
+section.img2-location
+{
+    position: absolute;
+    top: 40vh;
+    left: 1vw;
+    width: 9vw;
+    height: 25vh;
+    background-color: #a57b00;
+    border-radius: 25px;
+    text-align: center;
+}
+
+h1.content-header
+{
+    position: relative;
+    left: 1vw;
+    font-size: 10vh;
+    font-family: "Times New Roman", Times, serif;
+    margin: 0;
+    padding: 0;
+}
+
+article.content-paragraph
+{
+    width: 28vw;
+    height: 38vh;
+    padding: 1vh;
+    margin: 1vh;
+    border-radius: 24px;
+}
+article.item1-location
+{
+    position: relative;
+    left:18vw;
+}
+article.item2-location
+{
+    position: relative;
+    left:18vw;
+}
+p.content-paragraph
+{
+    padding: 2vh;
+    border-radius: 25px;
+}
+
+section.form-location
+{
+    position: absolute;
+    left: 70vw;
+    top: 140vh;
+
+    text-align:center;
+
+    width: 14vw;
+    height: 14vw;
+    border-radius: 25px;
+}
+form.form-background
+{
+    position:relative;
+    left: 1vw;
+    top: 1vh;
+    width: 12vw;
+    height: 24vh;
+    border-radius: 25px;
+}

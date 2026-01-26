@@ -1,4 +1,55 @@
 body
 {
-    background-color: #fad76c
+    background-color: #fad76c;
+    text-align: center;
+}
+
+header
+{
+    background-color: #a57b00;
+    height: 5vh;
+    width: 100%;
+    position: sticky;
+    top: 0%;
+    left: 0%;
+    z-index: 1;
+
+    font-size: 3vh;
+}
+
+.item-background
+{
+    background-color: #bf9a2f;
+}
+
+.content-background
+{
+    background-color: #fabb00;
+}
+
+.description-background
+{
+    background-color: #facb3f;
+}
+
+footer
+{
+    background-color: #a57b00;
+}
+
+a
+{
+    text-decoration: none;
+}
+a:hover
+{
+    color: darkblue;
+    text-decoration: underline;
+}
+img.footer-image
+{
+    width: 5vh;
+    height: 5vh;
+    position: relative;
+    top: 0.5vh;
 }
